@@ -133,7 +133,7 @@ _(這份工作表只需要建立好第一列標頭即可，後續玩家成績會
 ### 操作流程
 
 1. **將專案推送到 GitHub**
-   將本地專案推送到你自己的 GitHub Repository 的 `main` 分支。
+   將本地專案推送到你自己的 GitHub Repository 的 `master` 或 `main` 分支。
 
 2. **前往 Repository 的 Settings (設定)**
    點選 `Settings` -> 左側邊欄選單進入 `Pages`。
@@ -151,5 +151,5 @@ _(這份工作表只需要建立好第一列標頭即可，後續玩家成績會
      依照需求建立 `REACT_APP_PASS_THRESHOLD` 與 `REACT_APP_QUESTION_COUNT` (如果沒填，預設為 3 與 5)。
 
 4. **觸發自動部署**
-   一切設定就緒後，下次只要將變更推送到預設的 `main` 分支，或者收到 Pull Request，GitHub Actions 就會啟動自動化建置程序。
+   一切設定就緒後，下次只要將變更推送到預設的 `master` 或 `main` 分支，或者收到 Pull Request，GitHub Actions 就會啟動自動化建置程序。
    你可以在 GitHub Repository 頁面的 **"Actions"** 分頁觀察部署狀況。部署完畢後會提供專屬的線上網址，任何人都可以立刻透過該網址遊玩！
